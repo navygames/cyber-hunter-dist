@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "launcher": "dotnet",
- "version": "2026.11.14-140214",
+ "version": "2026.12.19-022855",
  "files": [
   {
    "path": "CyberHunter.bat",
@@ -475,8 +475,8 @@
   },
   {
    "path": "client/native/build/script/manifest.json",
-   "sha256": "a4cbb9d05d403495ff5672659b03816f6d83bed63fe1445bcd72731fb18a4605",
-   "size": 10345
+   "sha256": "943742e2b40c1366710cb70ee004c7c9df1e5f7ce479c3d3dc60a5712f1115f4",
+   "size": 10460
   },
   {
    "path": "client/native/build/script/reawakening/__init__.nxs",
@@ -495,8 +495,8 @@
   },
   {
    "path": "client/native/build/script/reawakening/pack.nxs",
-   "sha256": "4dd190e9bd9a08754c14ea9a2940bdebbbbe669fa4bd28d0fbd5a6c5686a0f37",
-   "size": 2064508
+   "sha256": "3959e5c028e42dd9a687b1acf9991ef3f7aaf4bdd6b0b0943c873417737ec94a",
+   "size": 2091620
   },
   {
    "path": "game-server/src/sync_supabase.js",
